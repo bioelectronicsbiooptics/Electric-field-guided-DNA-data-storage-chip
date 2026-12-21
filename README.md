@@ -1,5 +1,34 @@
-# Liquid-DNA-Drive-System
-# All MATLAB file
+# Electric-field-guided DNA data storage chip
+
+> **Code for:** Lim D, Kang T, Lee W, Haider Z, Noh S, Yu M, Huang XC, Eun HS, **Song Y**. "Electric field–guided random-access DNA data storage." *Science Advances* **12**(23), eaee4328 (2026).
+> DOI: [https://doi.org/10.1126/sciadv.aee4328](https://doi.org/10.1126/sciadv.aee4328)
+> Lab: [Bioelectronics & Biooptics Lab](https://bbl.stdbioelec.com) · [Standard Bioelectronics](https://stdbioelec.com)
+
+## About the paper
+
+The paper presents an electric field-guided DNA pool elongation system for DNA data storage. An electric field-driven DNA memory chip combines immobilization (encoding) with reusable synthesis-based access, so that position-specific primer hybridization and elongation can be performed at room temperature. This repository contains the MATLAB scripts used to process the FASTQ sequencing data (read assembly, primer matching, quality analysis) and to encode and decode the stored data.
+
+## How to cite
+
+If you use this code, please cite the paper:
+
+```bibtex
+@article{lim2026electric,
+  title   = {Electric field--guided random-access {DNA} data storage},
+  author  = {Lim, Doyeon and Kang, Taeseok and Lee, Wonjin and Haider, Zeeshan and Noh, Seunghwan and Yu, Minsang and Huang, Xiaohua C. and Eun, Hyuk Soo and Song, Youngjun},
+  journal = {Science Advances},
+  volume  = {12},
+  number  = {23},
+  pages   = {eaee4328},
+  year    = {2026},
+  doi     = {10.1126/sciadv.aee4328},
+  url     = {https://doi.org/10.1126/sciadv.aee4328}
+}
+```
+
+---
+
+## All MATLAB files
 
 This repository contains a MATLAB script for processing DNA sequences from FASTQ files. It performs sequence assembly, quality score analysis, and includes functionalities for handling oligonucleotide data.
 
